@@ -2,6 +2,15 @@
 
 <h1 align="center">Hi, I'm Vasiliy.</h1>
 
+<h3 align="center">Frontend & BI Developer | Transport Analytics & Data Visualization</h3>
+
+<p align="center">
+  I'm a frontend and BI developer focused on transport analytics and data visualization.<br>
+  I turn transportation data into clear, interactive dashboards that support better decisions.
+</p>
+
+<br>
+
 <div align="center">
   <!-- Иконки языков и технологий -->
   <img width="12" />
@@ -27,4 +36,4 @@
   <img src="https://raw.githubusercontent.com/MoreDisciplinePls/MoreDisciplinePls/output/github-contribution-grid-snake.svg" alt="Snake animation" />
 </div>
 
-<h2 align="center"># MoreDisciplinePls</h2>
+<h2 align="center">MoreDisciplinePls</h2>
