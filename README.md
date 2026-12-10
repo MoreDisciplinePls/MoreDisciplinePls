@@ -15,6 +15,8 @@
   <img src="./transport.svg" width="100%" alt="Animated transit map and ridership chart" />
 </div>
 
+<br>
+
 <div align="center">
   <!-- Иконки языков и технологий -->
   <img width="12" />
@@ -27,17 +29,5 @@
 </div>
 
 <br>
-
-<!-- Блок статистики -->
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=MoreDisciplinePls&show_icons=true&theme=radical&locale=ru" alt="Статистика GitHub" />
-</div>
-
-<br>
-
-<!-- График активности (змейка или контрибуции) -->
-<div align="center">
-  <img src="https://raw.githubusercontent.com/MoreDisciplinePls/MoreDisciplinePls/output/github-contribution-grid-snake.svg" alt="Snake animation" />
-</div>
 
 <h2 align="center">MoreDisciplinePls</h2>
