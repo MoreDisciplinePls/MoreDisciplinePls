@@ -12,6 +12,10 @@
 <br>
 
 <div align="center">
+  <img src="./transport.svg" width="100%" alt="Animated transit map and ridership chart" />
+</div>
+
+<div align="center">
   <!-- Иконки языков и технологий -->
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original-wordmark.svg"  height="40" alt="sql logo" />  
